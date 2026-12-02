@@ -1,0 +1,12 @@
+[
+  {"pregunta": "Nunca he corrido, ¿cómo empiezo para llegar a 5K?", "fuente_esperada": "plan_5k_principiantes.md"},
+  {"pregunta": "¿Cuántos días a la semana debo entrenar si soy principiante?", "fuente_esperada": "plan_5k_principiantes.md"},
+  {"pregunta": "¿Qué hago si una semana del plan se me hace muy difícil?", "fuente_esperada": "plan_5k_principiantes.md"},
+  {"pregunta": "¿Cómo debo calentar antes de salir a correr?", "fuente_esperada": "tecnica_y_calentamiento.md"},
+  {"pregunta": "¿Qué es la cadencia y cómo la mejoro?", "fuente_esperada": "tecnica_y_calentamiento.md"},
+  {"pregunta": "¿Cómo debo mover los brazos al correr?", "fuente_esperada": "tecnica_y_calentamiento.md"},
+  {"pregunta": "¿Qué ejercicios de fuerza me ayudan como corredor?", "fuente_esperada": "tecnica_y_calentamiento.md"},
+  {"pregunta": "Me duele la parte interna de la tibia, ¿qué puede ser?", "fuente_esperada": "recuperacion_y_lesiones.md"},
+  {"pregunta": "¿Cada cuánto debo cambiar mis zapatillas?", "fuente_esperada": "recuperacion_y_lesiones.md"},
+  {"pregunta": "¿Qué es una semana de descarga?", "fuente_esperada": "recuperacion_y_lesiones.md"}
+]

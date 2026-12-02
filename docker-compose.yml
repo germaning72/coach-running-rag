@@ -1,0 +1,36 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.0
+    ports:
+      - "6333:6333"   # panel web en http://localhost:6333/dashboard
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  api:
+    build: .
+    env_file: .env
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      DB_PATH: /state/profiles.db
+      DOCS_DIR: /code/data/docs
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/code/data
+      - app_state:/state
+    depends_on:
+      - qdrant
+
+  bot:
+    build: .
+    command: python -m app.telegram_bot
+    env_file: .env
+    environment:
+      API_URL: http://api:8000
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  qdrant_data:
+  app_state:
